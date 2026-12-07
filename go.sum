@@ -23,8 +23,8 @@ github.com/go-richdoc/richdoc v0.10.0 h1:+BsIDF1iX1QNzk96uMX6VbsVmiGwXoabFdBkI+0
 github.com/go-richdoc/richdoc v0.10.0/go.mod h1:zZIyjS9RnUk0qC9kz1cTZsQHdbBZlKSMXWsTZOEeowc=
 github.com/go-simd/highway v0.0.14 h1:O3HPG00qgLGlrQyYBlMGyLYsuzZrqHA4+XNptPjV5gs=
 github.com/go-simd/highway v0.0.14/go.mod h1:t5XBPxqa10Lnj0frQS7Ur0JaN+/CckEmm5HXrqBDxXA=
-github.com/go-tex/engine v0.313.0 h1:FBi8t2zOwn8Fn7d271R1uMi6JVvWw4lbBje4njmReeQ=
-github.com/go-tex/engine v0.313.0/go.mod h1:rnluqCdMSJB6xGNiNg5wp0Vrjm6/j0JsSArq/YoFyk0=
+github.com/go-tex/engine v0.320.0 h1:0Rmu6hqanMF75ZrQVoSy7OI12X+jCoNNmchFpZQrN2s=
+github.com/go-tex/engine v0.320.0/go.mod h1:rnluqCdMSJB6xGNiNg5wp0Vrjm6/j0JsSArq/YoFyk0=
 github.com/go-tex/math v0.67.0 h1:9prg8T24nGhjQC2DhJhZ1wSgVfbh7bjiG9rGqAQ+0Z0=
 github.com/go-tex/math v0.67.0/go.mod h1:Wn/mxUr7OlSc8EeID1k6yA2Nw8Xpay7g5smKuyIKUv4=
 github.com/go-tex/texmf v0.9.0 h1:Kj1kkpk+umHuiSeEPH3Haj9lU8484C9aPXZ4RtgFCkU=
