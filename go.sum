@@ -7,8 +7,8 @@ github.com/go-compressions/xz v0.3.1 h1:z4U2wNrV71pgUvxkSlBuoZc7JCJ7d+Tb3tSjyMeG
 github.com/go-compressions/xz v0.3.1/go.mod h1:ZbYM2CbKR8SZzq6rqhqlWFnBaXrNhWwQyTSslnYQ0FU=
 github.com/go-docutils/docutils v0.141.1 h1:BqC1Llu4LnAMv0YKYFk7QedEvMJMIcHZJftwQ2KhZ5I=
 github.com/go-docutils/docutils v0.141.1/go.mod h1:PQB3SpBv7HKEjFW2kH5+l8+zVeDhFayMnwp8jjT+MXk=
-github.com/go-gfx/gfx v0.43.1 h1:NwC1zFpt390rPbdHwQEHgo7n/gOKZPAaX/W2SCGbzG4=
-github.com/go-gfx/gfx v0.43.1/go.mod h1:nSDWko+TjrKBWz0uu4rPWLjKcv2q2kgHOEMao6fzPKU=
+github.com/go-gfx/gfx v0.45.0 h1:iX6C4w2gyMtr/uisn9hkC8195CdoTpZ4G3yY1R4fHto=
+github.com/go-gfx/gfx v0.45.0/go.mod h1:hxlz1mE4cWElBjah97Vuw3fnP6vGZOdccg79tPO3FzY=
 github.com/go-images/jpeg2000 v0.14.0 h1:/nH3l5r95E7OkNZCfq7gmoDQvJzVAhmSw6rd2Ifk7jo=
 github.com/go-images/jpeg2000 v0.14.0/go.mod h1:4/Pp3Jp2es5lA8/Ema8F7dFwl0vZprCj9MyznIz9Gdc=
 github.com/go-opentype/fonts v0.14.0 h1:WHw7k9gkHT1pu9B2yyvd0FWyQqn/4NKFQoKhvMYt3Mo=
@@ -23,10 +23,10 @@ github.com/go-richdoc/richdoc v0.10.0 h1:+BsIDF1iX1QNzk96uMX6VbsVmiGwXoabFdBkI+0
 github.com/go-richdoc/richdoc v0.10.0/go.mod h1:zZIyjS9RnUk0qC9kz1cTZsQHdbBZlKSMXWsTZOEeowc=
 github.com/go-simd/highway v0.0.14 h1:O3HPG00qgLGlrQyYBlMGyLYsuzZrqHA4+XNptPjV5gs=
 github.com/go-simd/highway v0.0.14/go.mod h1:t5XBPxqa10Lnj0frQS7Ur0JaN+/CckEmm5HXrqBDxXA=
-github.com/go-tex/engine v0.320.0 h1:0Rmu6hqanMF75ZrQVoSy7OI12X+jCoNNmchFpZQrN2s=
-github.com/go-tex/engine v0.320.0/go.mod h1:rnluqCdMSJB6xGNiNg5wp0Vrjm6/j0JsSArq/YoFyk0=
-github.com/go-tex/math v0.67.0 h1:9prg8T24nGhjQC2DhJhZ1wSgVfbh7bjiG9rGqAQ+0Z0=
-github.com/go-tex/math v0.67.0/go.mod h1:Wn/mxUr7OlSc8EeID1k6yA2Nw8Xpay7g5smKuyIKUv4=
+github.com/go-tex/engine v0.323.0 h1:6rRVBGfIteP6b3oI9pTFM0LvpmHEroBUU13fr0mC85U=
+github.com/go-tex/engine v0.323.0/go.mod h1:KJXnlQ/6qssa7zkmxcCpfEYLWhMb53okeWvxWZjxKyc=
+github.com/go-tex/math v0.68.0 h1:1P5gJb/Lcu2V03W39MyPsYFFtVOM3XuFmCebGljPw3w=
+github.com/go-tex/math v0.68.0/go.mod h1:Wn/mxUr7OlSc8EeID1k6yA2Nw8Xpay7g5smKuyIKUv4=
 github.com/go-tex/texmf v0.9.0 h1:Kj1kkpk+umHuiSeEPH3Haj9lU8484C9aPXZ4RtgFCkU=
 github.com/go-tex/texmf v0.9.0/go.mod h1:rYtGrSQfQ/WAVRCze/tqGu+h400f5ARSdsasA2Kvo1g=
 github.com/go-typeset/hyphenation v1.0.1 h1:ce5eCamkShBajudWO+KTLB/NVIjqIKN3yzQlYlRRJf8=
